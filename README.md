@@ -7,11 +7,9 @@ O objetivo é consolidar conhecimentos em desenvolvimento de aplicações server
 ## Estrutura do Repositório
 
 ```text
-nodejs-exercises/
-├── basic/       # Fundamentos do Node.js
-├── api/         # Desenvolvimento de APIs REST
-├── express/     # Aplicações utilizando Express.js
-└── db/          # Integração com bancos de dados
+NodeJourney/
+├── challengings/ # Desafios de Node.js
+├── classes/      # Tópicos principais para protocolo HTTP.
 ```
 
 ### Módulos
